@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: accounting-erp-laravel
+  labels:
+    name: accounting-erp-laravel
+    app: liberu-accounting
